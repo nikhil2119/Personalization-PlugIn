@@ -62,7 +62,7 @@ export function buildPreferenceInstruction(profile: DeveloperProfile): SystemPar
     `- Commit message style: ${profile.commitMessageStyle || 'none specified'}`,
     `- PR writing style: ${profile.prWritingStyle || 'none specified'}`,
     '',
-    `Always write your natural-language responses in ${profile.language} (while keeping code, identifiers, and technical terms accurate), unless the user explicitly asks for another language or a mandatory repository rule requires it.`,
+    `IMPORTANT: You MUST write your entire natural-language response in ${profile.language} (even if the user writes their prompt in English or another language), while keeping code, file paths, identifiers, and technical terms accurate. Only switch languages if the user explicitly asks you to reply in a different language or a mandatory repository rule requires it.`,
     '',
     'These are your saved personal preferences. Apply them unless they conflict',
     'with mandatory repository standards, project rules, or explicit user instructions.',
