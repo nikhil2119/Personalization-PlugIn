@@ -1,0 +1,43 @@
+{
+  "name": "developer-personalization",
+  "version": "0.0.1",
+  "description": "OpenCode plugin for developer personalization — global developer profile with repository-specific overrides",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node scripts/build-tui.mjs",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/tests/*.test.js"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "personalization",
+    "developer"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/preset-typescript": "^7.27.1",
+    "@opencode/ai": "2.5.1",
+    "@opencode/client": "2.5.1",
+    "@types/node": "^20.19.0",
+    "babel-preset-solid": "^1.9.16",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.5.1",
+    "@opentui/solid": "^0.9.17",
+    "solid-js": "^1.9.20"
+  },
+  "exports": {
+    ".": "./dist/index.js",
+    "./tui": "./dist/tui.js",
+    "./package.json": "./package.json"
+  }
+}
